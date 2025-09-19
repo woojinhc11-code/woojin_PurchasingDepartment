@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>주문 관리 대시보드</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+        <h1>주문 관리 대시보드</h1>
+        <!-- ``<button id="testButton">데이터베이스에 테스트 주문 추가하기</button>`` -->
+
+        <form id="add-order-form">
+        <input type="text" id="hospital-name" placeholder="병원명" required>
+        <input type="text" id="product-name" placeholder="제품명" required>
+        <input type="number" id="quantity" placeholder="수량" required>
+        <button type="submit">주문 추가</button>
+        </form>
+        
+        <div class="board-container">
+        <div class="board-column">
+            <h2>신규 접수</h2>
+            <div class="card-list" id="new-orders">
+                </div>
+        </div>
+        <div class="board-column">
+            <h2>발주 필요</h2>
+            <div class="card-list" id="pending-purchase">
+                </div>
+        </div>
+        <div class="board-column">
+            <h2>피킹 대기</h2>
+            <div class="card-list" id="pending-picking">
+                </div>
+        </div>
+        <div class="board-column">
+            <h2>완료</h2>
+            <div class="card-list" id="completed">
+                </div>
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+body { font-family: sans-serif; }
+.board-container { display: flex; gap: 10px; }
+.board-column { flex: 1; background-color: #f4f5f7; padding: 10px; border-radius: 5px; }
+.card-list { min-height: 100px; }
+.order-card { background-color: white; border-radius: 3px; box-shadow: 0 1px 0 rgba(9,30,66,.25); padding: 10px; margin-bottom: 8px; }
+.order-card h4 { margin: 0 0 5px 0; }
+.order-card p { margin: 0; font-size: 14px; color: #5e6c84; }
